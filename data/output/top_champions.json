@@ -1,82 +1,82 @@
 {
   "TOP": [
     {
-      "win_rate": 0.75,
-      "pick_rate": 0.005,
-      "avg_kda": 3.05,
-      "games": 12,
-      "champion": "AurelionSol"
+      "win_rate": 0.929,
+      "pick_rate": 0.007,
+      "avg_kda": 2.83,
+      "games": 14,
+      "champion": "Zed"
     },
     {
-      "win_rate": 0.667,
-      "pick_rate": 0.01,
-      "avg_kda": 2.38,
-      "games": 21,
-      "champion": "Heimerdinger"
+      "win_rate": 0.833,
+      "pick_rate": 0.006,
+      "avg_kda": 6.91,
+      "games": 12,
+      "champion": "Janna"
     }
   ],
   "JUNGLE": [
     {
-      "win_rate": 0.64,
-      "pick_rate": 0.023,
-      "avg_kda": 4.85,
-      "games": 50,
-      "champion": "Ivern"
+      "win_rate": 0.667,
+      "pick_rate": 0.009,
+      "avg_kda": 3.16,
+      "games": 18,
+      "champion": "Pantheon"
     },
     {
-      "win_rate": 0.632,
-      "pick_rate": 0.009,
-      "avg_kda": 3.72,
-      "games": 19,
-      "champion": "FiddleSticks"
+      "win_rate": 0.654,
+      "pick_rate": 0.013,
+      "avg_kda": 4.45,
+      "games": 26,
+      "champion": "Zac"
     }
   ],
   "MIDDLE": [
     {
-      "win_rate": 0.667,
+      "win_rate": 0.9,
       "pick_rate": 0.005,
-      "avg_kda": 2.65,
-      "games": 12,
-      "champion": "Pantheon"
+      "avg_kda": 3.19,
+      "games": 10,
+      "champion": "Ziggs"
     },
     {
-      "win_rate": 0.652,
-      "pick_rate": 0.011,
-      "avg_kda": 2.24,
-      "games": 23,
-      "champion": "Veigar"
+      "win_rate": 0.704,
+      "pick_rate": 0.014,
+      "avg_kda": 3.2,
+      "games": 27,
+      "champion": "Riven"
     }
   ],
   "BOTTOM": [
     {
-      "win_rate": 0.75,
-      "pick_rate": 0.009,
-      "avg_kda": 2.38,
-      "games": 20,
-      "champion": "Yone"
+      "win_rate": 0.667,
+      "pick_rate": 0.006,
+      "avg_kda": 2.13,
+      "games": 12,
+      "champion": "TwistedFate"
     },
     {
-      "win_rate": 0.722,
-      "pick_rate": 0.008,
-      "avg_kda": 4.11,
-      "games": 18,
-      "champion": "Veigar"
+      "win_rate": 0.656,
+      "pick_rate": 0.016,
+      "avg_kda": 2.47,
+      "games": 32,
+      "champion": "Ziggs"
     }
   ],
   "UTILITY": [
     {
-      "win_rate": 0.61,
-      "pick_rate": 0.027,
-      "avg_kda": 2.92,
-      "games": 59,
-      "champion": "Taric"
+      "win_rate": 0.714,
+      "pick_rate": 0.007,
+      "avg_kda": 3.21,
+      "games": 14,
+      "champion": "Maokai"
     },
     {
-      "win_rate": 0.6,
-      "pick_rate": 0.007,
-      "avg_kda": 2.07,
-      "games": 15,
-      "champion": "Amumu"
+      "win_rate": 0.714,
+      "pick_rate": 0.011,
+      "avg_kda": 3.51,
+      "games": 21,
+      "champion": "Morgana"
     }
   ]
 }

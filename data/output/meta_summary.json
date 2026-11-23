@@ -1,11 +1,11 @@
 {
-  "patch": "16.22",
+  "patch": "16.23",
   "region": "EUW",
   "tiers": [
     "CHALLENGER",
     "GRANDMASTER"
   ],
-  "total_matches": 2189,
+  "total_matches": 2206,
   "total_champions_tracked": 173,
-  "last_updated": "2026-11-16T15:11:30Z"
+  "last_updated": "2026-11-23T17:44:13Z"
 }
