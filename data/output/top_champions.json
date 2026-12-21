@@ -1,82 +1,82 @@
 {
   "TOP": [
     {
-      "win_rate": 0.769,
-      "pick_rate": 0.006,
-      "avg_kda": 2.59,
-      "games": 13,
-      "champion": "Qiyana"
+      "win_rate": 0.85,
+      "pick_rate": 0.009,
+      "avg_kda": 3.17,
+      "games": 20,
+      "champion": "Ivern"
     },
     {
-      "win_rate": 0.722,
-      "pick_rate": 0.009,
-      "avg_kda": 2.07,
-      "games": 18,
-      "champion": "Ryze"
+      "win_rate": 0.7,
+      "pick_rate": 0.004,
+      "avg_kda": 3.15,
+      "games": 10,
+      "champion": "Karma"
     }
   ],
   "JUNGLE": [
     {
-      "win_rate": 0.727,
-      "pick_rate": 0.005,
-      "avg_kda": 3.43,
-      "games": 11,
-      "champion": "Gragas"
+      "win_rate": 0.846,
+      "pick_rate": 0.006,
+      "avg_kda": 4.62,
+      "games": 13,
+      "champion": "Trundle"
     },
     {
-      "win_rate": 0.667,
-      "pick_rate": 0.01,
-      "avg_kda": 2.55,
-      "games": 21,
-      "champion": "Zaahen"
+      "win_rate": 0.727,
+      "pick_rate": 0.005,
+      "avg_kda": 3.8,
+      "games": 11,
+      "champion": "MasterYi"
     }
   ],
   "MIDDLE": [
     {
-      "win_rate": 0.737,
-      "pick_rate": 0.019,
-      "avg_kda": 3.17,
-      "games": 38,
-      "champion": "Hwei"
+      "win_rate": 0.769,
+      "pick_rate": 0.006,
+      "avg_kda": 2.73,
+      "games": 13,
+      "champion": "Neeko"
     },
     {
-      "win_rate": 0.7,
-      "pick_rate": 0.01,
-      "avg_kda": 2.39,
-      "games": 20,
-      "champion": "Camille"
+      "win_rate": 0.733,
+      "pick_rate": 0.007,
+      "avg_kda": 3.26,
+      "games": 15,
+      "champion": "Veigar"
     }
   ],
   "BOTTOM": [
     {
-      "win_rate": 1.0,
-      "pick_rate": 0.006,
-      "avg_kda": 4.18,
-      "games": 12,
-      "champion": "Heimerdinger"
+      "win_rate": 0.7,
+      "pick_rate": 0.009,
+      "avg_kda": 2.23,
+      "games": 20,
+      "champion": "Yone"
     },
     {
-      "win_rate": 0.7,
-      "pick_rate": 0.005,
-      "avg_kda": 1.97,
-      "games": 10,
-      "champion": "Fiora"
+      "win_rate": 0.688,
+      "pick_rate": 0.007,
+      "avg_kda": 2.47,
+      "games": 16,
+      "champion": "Zyra"
     }
   ],
   "UTILITY": [
     {
-      "win_rate": 0.743,
-      "pick_rate": 0.017,
-      "avg_kda": 2.94,
-      "games": 35,
-      "champion": "Galio"
+      "win_rate": 0.667,
+      "pick_rate": 0.005,
+      "avg_kda": 3.69,
+      "games": 12,
+      "champion": "FiddleSticks"
     },
     {
-      "win_rate": 0.7,
-      "pick_rate": 0.005,
-      "avg_kda": 2.09,
-      "games": 10,
-      "champion": "Taliyah"
+      "win_rate": 0.615,
+      "pick_rate": 0.012,
+      "avg_kda": 3.16,
+      "games": 26,
+      "champion": "Taric"
     }
   ]
 }

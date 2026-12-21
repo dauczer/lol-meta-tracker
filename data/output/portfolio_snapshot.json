@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T00:46:39Z",
+  "generated_at": "2026-12-21T14:44:10Z",
   "scope": {
     "patch": "16.24",
     "region": "EUW",
@@ -13,7 +13,7 @@
     "lookback_days": 7
   },
   "sample": {
-    "matches": 2207,
+    "matches": 2240,
     "champions": 173
   },
   "methodology": {
@@ -23,41 +23,41 @@
     "minimum_movement": 0.005
   },
   "comparison": {
-    "available": false,
-    "same_patch": false,
-    "previous_generated_at": "2026-12-07T18:46:58Z",
-    "previous_patch": "16.23",
-    "reason": "patch_changed"
+    "available": true,
+    "same_patch": true,
+    "previous_generated_at": "2026-12-15T00:46:39Z",
+    "previous_patch": "16.24",
+    "reason": null
   },
   "roles": {
     "TOP": {
       "leaders": [
         {
           "rank": 1,
-          "champion": "Camille",
-          "win_rate": 0.582,
-          "pick_rate": 0.097,
-          "games": 196,
-          "kda_ratio": 2.02,
-          "pick_rate_delta": null
+          "champion": "Aurora",
+          "win_rate": 0.649,
+          "pick_rate": 0.034,
+          "games": 77,
+          "kda_ratio": 2.85,
+          "pick_rate_delta": 0.002
         },
         {
           "rank": 2,
-          "champion": "Gragas",
-          "win_rate": 0.603,
-          "pick_rate": 0.036,
-          "games": 73,
-          "kda_ratio": 1.99,
-          "pick_rate_delta": null
+          "champion": "Malphite",
+          "win_rate": 0.589,
+          "pick_rate": 0.058,
+          "games": 129,
+          "kda_ratio": 2.51,
+          "pick_rate_delta": 0.019
         },
         {
           "rank": 3,
-          "champion": "Olaf",
-          "win_rate": 0.562,
-          "pick_rate": 0.072,
-          "games": 146,
-          "kda_ratio": 1.67,
-          "pick_rate_delta": null
+          "champion": "Fiora",
+          "win_rate": 0.578,
+          "pick_rate": 0.052,
+          "games": 116,
+          "kda_ratio": 1.46,
+          "pick_rate_delta": 0.0
         }
       ]
     },
@@ -65,30 +65,30 @@
       "leaders": [
         {
           "rank": 1,
-          "champion": "Sion",
-          "win_rate": 0.61,
-          "pick_rate": 0.058,
-          "games": 118,
-          "kda_ratio": 3.92,
-          "pick_rate_delta": null
+          "champion": "Kindred",
+          "win_rate": 0.667,
+          "pick_rate": 0.046,
+          "games": 102,
+          "kda_ratio": 3.02,
+          "pick_rate_delta": 0.021
         },
         {
           "rank": 2,
-          "champion": "Nidalee",
-          "win_rate": 0.584,
-          "pick_rate": 0.056,
-          "games": 113,
-          "kda_ratio": 4.08,
-          "pick_rate_delta": null
+          "champion": "Briar",
+          "win_rate": 0.667,
+          "pick_rate": 0.02,
+          "games": 45,
+          "kda_ratio": 2.93,
+          "pick_rate_delta": 0.003
         },
         {
           "rank": 3,
-          "champion": "Diana",
-          "win_rate": 0.593,
-          "pick_rate": 0.04,
-          "games": 81,
-          "kda_ratio": 3.12,
-          "pick_rate_delta": null
+          "champion": "Nunu",
+          "win_rate": 0.641,
+          "pick_rate": 0.029,
+          "games": 64,
+          "kda_ratio": 3.77,
+          "pick_rate_delta": -0.001
         }
       ]
     },
@@ -96,30 +96,30 @@
       "leaders": [
         {
           "rank": 1,
-          "champion": "Hwei",
-          "win_rate": 0.737,
-          "pick_rate": 0.019,
-          "games": 38,
-          "kda_ratio": 3.17,
-          "pick_rate_delta": null
+          "champion": "Yone",
+          "win_rate": 0.559,
+          "pick_rate": 0.079,
+          "games": 177,
+          "kda_ratio": 1.91,
+          "pick_rate_delta": 0.013
         },
         {
           "rank": 2,
-          "champion": "Ahri",
-          "win_rate": 0.549,
-          "pick_rate": 0.136,
-          "games": 277,
-          "kda_ratio": 3.13,
-          "pick_rate_delta": null
+          "champion": "Orianna",
+          "win_rate": 0.542,
+          "pick_rate": 0.085,
+          "games": 190,
+          "kda_ratio": 2.87,
+          "pick_rate_delta": 0.001
         },
         {
           "rank": 3,
-          "champion": "Annie",
-          "win_rate": 0.6,
-          "pick_rate": 0.037,
-          "games": 75,
-          "kda_ratio": 2.42,
-          "pick_rate_delta": null
+          "champion": "Diana",
+          "win_rate": 0.587,
+          "pick_rate": 0.021,
+          "games": 46,
+          "kda_ratio": 2.21,
+          "pick_rate_delta": -0.007
         }
       ]
     },
@@ -127,30 +127,30 @@
       "leaders": [
         {
           "rank": 1,
-          "champion": "Karthus",
-          "win_rate": 0.646,
-          "pick_rate": 0.032,
-          "games": 65,
-          "kda_ratio": 2.51,
-          "pick_rate_delta": null
+          "champion": "Varus",
+          "win_rate": 0.613,
+          "pick_rate": 0.073,
+          "games": 163,
+          "kda_ratio": 2.4,
+          "pick_rate_delta": 0.029
         },
         {
           "rank": 2,
-          "champion": "Corki",
-          "win_rate": 0.559,
-          "pick_rate": 0.137,
-          "games": 279,
+          "champion": "Jinx",
+          "win_rate": 0.636,
+          "pick_rate": 0.039,
+          "games": 88,
           "kda_ratio": 2.4,
-          "pick_rate_delta": null
+          "pick_rate_delta": 0.003
         },
         {
           "rank": 3,
-          "champion": "Zeri",
-          "win_rate": 0.558,
-          "pick_rate": 0.107,
-          "games": 217,
-          "kda_ratio": 2.37,
-          "pick_rate_delta": null
+          "champion": "Vladimir",
+          "win_rate": 0.631,
+          "pick_rate": 0.029,
+          "games": 65,
+          "kda_ratio": 3.5,
+          "pick_rate_delta": 0.005
         }
       ]
     },
@@ -158,36 +158,92 @@
       "leaders": [
         {
           "rank": 1,
-          "champion": "Galio",
-          "win_rate": 0.743,
-          "pick_rate": 0.017,
-          "games": 35,
-          "kda_ratio": 2.94,
-          "pick_rate_delta": null
+          "champion": "Renata",
+          "win_rate": 0.59,
+          "pick_rate": 0.054,
+          "games": 122,
+          "kda_ratio": 3.72,
+          "pick_rate_delta": 0.008
         },
         {
           "rank": 2,
-          "champion": "Pyke",
-          "win_rate": 0.589,
-          "pick_rate": 0.094,
-          "games": 190,
-          "kda_ratio": 2.5,
-          "pick_rate_delta": null
+          "champion": "Bard",
+          "win_rate": 0.569,
+          "pick_rate": 0.078,
+          "games": 174,
+          "kda_ratio": 3.29,
+          "pick_rate_delta": 0.011
         },
         {
           "rank": 3,
-          "champion": "Rakan",
-          "win_rate": 0.571,
-          "pick_rate": 0.079,
-          "games": 161,
-          "kda_ratio": 3.3,
-          "pick_rate_delta": null
+          "champion": "Blitzcrank",
+          "win_rate": 0.563,
+          "pick_rate": 0.063,
+          "games": 142,
+          "kda_ratio": 2.64,
+          "pick_rate_delta": 0.01
         }
       ]
     }
   },
   "movers": {
-    "up": [],
-    "down": []
+    "up": [
+      {
+        "role": "UTILITY",
+        "champion": "Senna",
+        "win_rate": 0.538,
+        "pick_rate": 0.105,
+        "previous_pick_rate": 0.053,
+        "pick_rate_delta": 0.052,
+        "games": 236
+      },
+      {
+        "role": "BOTTOM",
+        "champion": "Varus",
+        "win_rate": 0.613,
+        "pick_rate": 0.073,
+        "previous_pick_rate": 0.044,
+        "pick_rate_delta": 0.029,
+        "games": 163
+      },
+      {
+        "role": "BOTTOM",
+        "champion": "Jhin",
+        "win_rate": 0.508,
+        "pick_rate": 0.192,
+        "previous_pick_rate": 0.164,
+        "pick_rate_delta": 0.028,
+        "games": 429
+      }
+    ],
+    "down": [
+      {
+        "role": "UTILITY",
+        "champion": "Rell",
+        "win_rate": 0.552,
+        "pick_rate": 0.078,
+        "previous_pick_rate": 0.115,
+        "pick_rate_delta": -0.037,
+        "games": 174
+      },
+      {
+        "role": "JUNGLE",
+        "champion": "Sion",
+        "win_rate": 0.543,
+        "pick_rate": 0.031,
+        "previous_pick_rate": 0.058,
+        "pick_rate_delta": -0.027,
+        "games": 70
+      },
+      {
+        "role": "UTILITY",
+        "champion": "Pyke",
+        "win_rate": 0.465,
+        "pick_rate": 0.069,
+        "previous_pick_rate": 0.094,
+        "pick_rate_delta": -0.025,
+        "games": 155
+      }
+    ]
   }
 }
